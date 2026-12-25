@@ -2,14 +2,14 @@
 
 Scrape Justia with a JSON API. This repo has working Python examples for DataGuru's Justia scraper APIs: Justia Lawyer Search and Justia Lawyer Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0031 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Justia APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Justia Lawyer Search](#justia-lawyer-search) | Search Justia's US lawyer directory by state, city and practice area and get up to 40 lawyers per page with firms, phone numbers, addresses, ratings, experience, practice areas and law schools. | $0.0012 | [https://dataguru.cc/apis/justia-lawyer-search/](https://dataguru.cc/apis/justia-lawyer-search/) |
-| [Justia Lawyer Details](#justia-lawyer-details) | Get a lawyer's Justia profile, including firm, offices, phone, website, ratings, practice areas, bar admissions, education, experience, awards, associations, languages and fees. | $0.0022 | [https://dataguru.cc/apis/justia-lawyer-details/](https://dataguru.cc/apis/justia-lawyer-details/) |
+| [Justia Lawyer Search](#justia-lawyer-search) | Search Justia's US lawyer directory by state, city and practice area and get up to 40 lawyers per page with firms, phone numbers, addresses, ratings, experience, practice areas and law schools. | $0.0036 | [https://dataguru.cc/apis/justia-lawyer-search/](https://dataguru.cc/apis/justia-lawyer-search/) |
+| [Justia Lawyer Details](#justia-lawyer-details) | Get a lawyer's Justia profile, including firm, offices, phone, website, ratings, practice areas, bar admissions, education, experience, awards, associations, languages and fees. | $0.0031 | [https://dataguru.cc/apis/justia-lawyer-details/](https://dataguru.cc/apis/justia-lawyer-details/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search Justia's US lawyer directory by state, city and practice area and get up to 40 lawyers per page with firms, phone numbers, addresses, ratings, experience, practice areas and law schools.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/justia/lawyers/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0036 per successful request ($3.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/justia-lawyer-search/
 - Documentation: https://dataguru.cc/documentation/justia-lawyer-search/
@@ -268,7 +268,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get a lawyer's Justia profile, including firm, offices, phone, website, ratings, practice areas, bar admissions, education, experience, awards, associations, languages and fees.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/justia/lawyers/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/justia-lawyer-details/
 - Documentation: https://dataguru.cc/documentation/justia-lawyer-details/

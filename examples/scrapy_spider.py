@@ -1,8 +1,8 @@
 """Justia scraper API: Scrapy spider example.
 
 Runs DataGuru's Justia APIs and prints the JSON they return:
-  - Justia Lawyer Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Justia Lawyer Details: $0.0022 per successful request ($2.20 per 1,000)
+  - Justia Lawyer Search: $0.0036 per successful request ($3.60 per 1,000)
+  - Justia Lawyer Details: $0.0031 per successful request ($3.10 per 1,000)
 
 Setup:
     pip install -r requirements.txt
