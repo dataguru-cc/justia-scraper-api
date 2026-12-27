@@ -45,7 +45,7 @@ Search Justia's US lawyer directory by state, city and practice area and get up 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/justia/lawyers/search`
 - Price: $0.0036 per successful request ($3.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/justia-lawyer-search/
 - Documentation: https://dataguru.cc/documentation/justia-lawyer-search/
 
@@ -269,7 +269,7 @@ Get a lawyer's Justia profile, including firm, offices, phone, website, ratings,
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/justia/lawyers/details`
 - Price: $0.0031 per successful request ($3.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/justia-lawyer-details/
 - Documentation: https://dataguru.cc/documentation/justia-lawyer-details/
 
